@@ -55,9 +55,9 @@
     "preact": "^11.0.0"
   },
   "devDependencies": {
-    "@preact/signals": "^2.11.4",
-    "@types/node": "^26.6.11",
-    "jsdom": "^31.0.1",
+    "@preact/signals": "^2.12.0",
+    "@types/node": "^26.6.12",
+    "jsdom": "^31.3.0",
     "preact": "^11.3.0",
     "tsup": "^9.0.0",
     "typescript": "^7.0.2",
